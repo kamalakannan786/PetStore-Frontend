@@ -3,8 +3,7 @@ import { useNavigate } from "react-router-dom";
 import "../Css/Sellerpage.css";
 import "../Css/Homepage.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
-
-const API = "http://localhost:5001";
+import API from "../api";
 
 function Seller() {
   const user = JSON.parse(localStorage.getItem("user") || "null");

@@ -2,8 +2,7 @@ import React, { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "../Css/Admin.css";
-
-const API = "http://localhost:5001";
+import API from "../api";
 
 function Admin() {
   const navigate = useNavigate();
